@@ -190,9 +190,7 @@ android {
     buildFeatures {
         prefab true
         buildConfig true
-    }
 
-    lint { checReleaseBulids false
         abortOnError false
     }
 }
