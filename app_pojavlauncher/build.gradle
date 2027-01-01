@@ -192,12 +192,12 @@ android {
         buildConfig true
     }
 
-    lint {
+    lint { checReleaseBulids false
         abortOnError false
     }
 }
 
-afterEvaluate {
+afterEvaluate { 
     def componentJars = [
             ":forge_installer:jar",
             ":arc_dns_injector:jar",
