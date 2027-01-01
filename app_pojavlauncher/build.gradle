@@ -190,8 +190,6 @@ android {
     buildFeatures {
         prefab true
         buildConfig true
-
-        abortOnError false
     }
 }
 
